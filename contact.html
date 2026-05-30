@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT | CAFÉ LUMIGROVE</title>
+  <meta name="description" content="CAFÉ LUMIGROVE（カフェ・ルミグローブ）へのお問い合わせ・ご質問はこちらのフォームよりお気軽にご連絡ください。">
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">CAFÉ LUMI<span>GROVE</span></a>
+      <button class="nav-toggle" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="menu.html" class="nav-link">MENU</a>
+        <a href="access.html" class="nav-link">ACCESS</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SUBPAGE HERO -->
+  <section class="subpage-hero">
+    <img src="images/interior.png" alt="お問い合わせのイメージ画像" class="subpage-hero-bg">
+    <div class="subpage-hero-content">
+      <p>Contact Us</p>
+      <h1>お問い合わせ</h1>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="fade-in" style="text-align: center; max-width: 600px; margin: 0 auto 4rem;">
+        <p style="color: var(--text-secondary); line-height: 1.8;">
+          店舗やメニューについてのご質問、取材のご依頼など、以下のフォームよりお気軽にお問い合わせください。<br>
+          通常2〜3営業日以内にご返信いたします。
+        </p>
+      </div>
+
+      <div class="contact-container fade-in delay-100">
+        <form id="contact-form" novalidate>
+          
+          <div class="form-group">
+            <label for="name">お名前 <span>必須</span></label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="山田 太郎" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">メールアドレス <span>必須</span></label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="example@domain.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tel">電話番号</label>
+            <input type="tel" id="tel" name="tel" class="form-control" placeholder="090-1234-5678">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">お問い合わせ項目 <span>必須</span></label>
+            <select id="subject" name="subject" class="form-control" required style="appearance: none; -webkit-appearance: none; background-image: url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220%22><path fill=%22%232c1d11%22 d=%22M7 10l5 5 5-5z%22/></svg>'); background-repeat: no-repeat; background-position: right 1rem center; background-size: 1.5rem;">
+              <option value="general" selected>カフェ店舗についてのご意見・ご要望</option>
+              <option value="pre-open">9月プレオープンについてのお問い合わせ</option>
+              <option value="media">メディア取材・協業に関するご相談</option>
+              <option value="other">その他のお問い合わせ</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">お問い合わせ内容 <span>必須</span></label>
+            <textarea id="message" name="message" class="form-control" placeholder="お問い合わせ内容をご記入ください。" required></textarea>
+          </div>
+
+          <div style="text-align: center; margin-top: 3rem;">
+            <button type="submit" class="btn" style="width: 100%; max-width: 250px;">
+              <span>送信する</span>
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <h3>CAFÉ LUMI<span>GROVE</span></h3>
+        <p>都会の中にたたずむ、穏やかな木漏れ日のような場所。心地よい香りと共に、皆様のお越しをお待ちしております。</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>LINK</h4>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="about.html">コンセプト</a></li>
+          <li><a href="menu.html">メニュー</a></li>
+          <li><a href="access.html">アクセス</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>SHOP INFO</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 〒150-0002 東京都渋谷区渋谷X-X-X</p>
+        <p><i class="fas fa-envelope"></i> info@cafelumigrove.com</p>
+        <p><i class="far fa-clock"></i> 9:00 - 19:00 (L.O. 18:30)</p>
+        <p><i class="fas fa-calendar-alt"></i> 定休日: 毎週水曜日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CAFÉ LUMIGROVE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>

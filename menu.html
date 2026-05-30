@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU | CAFÉ LUMIGROVE</title>
+  <meta name="description" content="CAFÉ LUMIGROVE（カフェ・ルミグローブ）こだわりのコーヒー、手作りスイーツ、オーガニックなお食事メニューをご紹介します。">
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">CAFÉ LUMI<span>GROVE</span></a>
+      <button class="nav-toggle" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="menu.html" class="nav-link">MENU</a>
+        <a href="access.html" class="nav-link">ACCESS</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SUBPAGE HERO -->
+  <section class="subpage-hero">
+    <img src="images/hero.png" alt="コーヒーと焼き菓子のイメージ画像" class="subpage-hero-bg">
+    <div class="subpage-hero-content">
+      <p>Our Menu</p>
+      <h1>メニュー紹介</h1>
+    </div>
+  </section>
+
+  <!-- MENU LIST SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <!-- Category Tabs -->
+      <div class="menu-tabs fade-in">
+        <button class="menu-tab-btn active" data-filter="all">ALL</button>
+        <button class="menu-tab-btn" data-filter="drink">DRINK</button>
+        <button class="menu-tab-btn" data-filter="food">FOOD</button>
+        <button class="menu-tab-btn" data-filter="sweets">SWEETS</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid fade-in delay-100">
+        
+        <!-- Drink 1 -->
+        <div class="menu-grid-item" data-category="drink">
+          <div class="menu-item-img">
+            <img src="images/coffee_latte.png" alt="ハンドドリップコーヒー">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              ハンドドリップ珈琲 <span class="menu-item-price">¥600</span>
+            </h3>
+            <p class="menu-item-desc">丁寧に自家焙煎されたシングルオリジン豆を、ご注文を受けてから挽き、じっくりハンドドリップで抽出します。</p>
+          </div>
+        </div>
+
+        <!-- Drink 2 -->
+        <div class="menu-grid-item" data-category="drink">
+          <div class="menu-item-img">
+            <img src="images/hero.png" alt="カフェラテ">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              カフェラテ <span class="menu-item-price">¥650</span>
+            </h3>
+            <p class="menu-item-desc">濃厚なエスプレッソに、きめ細やかに仕上げたスチームドミルクを注いだ、優しい甘さの一杯です。</p>
+          </div>
+        </div>
+
+        <!-- Sweets 1 -->
+        <div class="menu-grid-item" data-category="sweets">
+          <div class="menu-item-img">
+            <img src="images/sweets.png" alt="自家製パウンドケーキ">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              自家製レモンパウンドケーキ <span class="menu-item-price">¥580</span>
+            </h3>
+            <p class="menu-item-desc">国産有機レモンを皮まで使い、しっとりと焼き上げました。レモンの爽やかな酸味とバターの香りが広がります。</p>
+          </div>
+        </div>
+
+        <!-- Food 1 -->
+        <div class="menu-grid-item" data-category="food">
+          <div class="menu-item-img">
+            <img src="images/interior.png" alt="アボカドトースト">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              アボカドと卵のオープンサンド <span class="menu-item-price">¥950</span>
+            </h3>
+            <p class="menu-item-desc">天然酵母カンパーニュに、完熟アボカドペーストと有機半熟卵をトッピング。オリーブオイルと塩胡椒のシンプルな味わい。</p>
+          </div>
+        </div>
+
+        <!-- Sweets 2 -->
+        <div class="menu-grid-item" data-category="sweets">
+          <div class="menu-item-img">
+            <img src="images/sweets.png" alt="チョコチップソフトクッキー">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              チョコチップソフトクッキー <span class="menu-item-price">¥400</span>
+            </h3>
+            <p class="menu-item-desc">外はサクッと、中はしっとりした食感のアメリカンスタイルクッキー。有機カカオの大きなチョコチップがたっぷり入っています。</p>
+          </div>
+        </div>
+
+        <!-- Food 2 -->
+        <div class="menu-grid-item" data-category="food">
+          <div class="menu-item-img">
+            <img src="images/hero.png" alt="スープ＆パン">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              日替わりスープと天然酵母パンのセット <span class="menu-item-price">¥980</span>
+            </h3>
+            <p class="menu-item-desc">季節の有機野菜をコトコト煮込んだ日替わりスープに、薪窯で焼かれた天然酵母ブレッドを添えた体に優しいセットです。</p>
+          </div>
+        </div>
+
+        <!-- Drink 3 -->
+        <div class="menu-grid-item" data-category="drink">
+          <div class="menu-item-img">
+            <img src="images/coffee_latte.png" alt="オーガニックハーブティー">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              オーガニックハーブティー <span class="menu-item-price">¥600</span>
+            </h3>
+            <p class="menu-item-desc">カモミール、ペパーミント、ルイボスなど、気分や体調に合わせて選べる100%オーガニックの厳選ハーブブレンドです。</p>
+          </div>
+        </div>
+
+        <!-- Sweets 3 -->
+        <div class="menu-grid-item" data-category="sweets">
+          <div class="menu-item-img">
+            <img src="images/sweets.png" alt="季節のフルーツタルト">
+          </div>
+          <div class="menu-item-info">
+            <h3 class="menu-item-title">
+              季節のフルーツタルト <span class="menu-item-price">¥680</span>
+            </h3>
+            <p class="menu-item-desc">サクサクの自家製タルト生地にカスタードクリームを敷き詰め、旬の完熟フルーツを贅沢に乗せた一品です。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <h3>CAFÉ LUMI<span>GROVE</span></h3>
+        <p>都会の中にたたずむ、穏やかな木漏れ日のような場所。心地よい香りと共に、皆様のお越しをお待ちしております。</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>LINK</h4>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="about.html">コンセプト</a></li>
+          <li><a href="menu.html">メニュー</a></li>
+          <li><a href="access.html">アクセス</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>SHOP INFO</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 〒150-0002 東京都渋谷区渋谷X-X-X</p>
+        <p><i class="fas fa-envelope"></i> info@cafelumigrove.com</p>
+        <p><i class="far fa-clock"></i> 9:00 - 19:00 (L.O. 18:30)</p>
+        <p><i class="fas fa-calendar-alt"></i> 定休日: 毎週水曜日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CAFÉ LUMIGROVE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>
